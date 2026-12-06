@@ -17,7 +17,7 @@
 
 ### `{ about }`
 
-Tech Lead @ **BSE — Business Systems Engineering** in Cairo, EG. Lead a team of 5 across 3 concurrent enterprise .NET Core / SQL Server projects for clients in MENA region.
+Senior Software Engineer @ **BSE — Business Systems Engineering** in Cairo, EG. Lead a team of 5 across 3 concurrent enterprise .NET Core / SQL Server projects for clients in MENA region.
 
 Previously Senior Software Engineer @ **Deriv** (Cyberjaya, MY) — tech-led a 5-person cross-functional team owning 20 event-driven microservices, 5 production databases, and 3 production servers processing millions of payment transactions per month on Amazon EKS.
 
