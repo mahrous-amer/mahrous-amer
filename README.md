@@ -27,7 +27,7 @@ I build scalable microservices, payment-processing pipelines, and high-availabil
 
 | Tier | Tools |
 | --- | --- |
-| **Core** | Go · Perl · Python · PL/pgSQL · T-SQL · Bash · AWS (EKS, CloudFormation) · Docker · Redis · Prometheus · C# .NET Core  |
+| **Core** | Go · Perl · Python · PL/pgSQL · T-SQL · Bash · AWS (CloudFormation) · Docker · Redis · Prometheus · C# .NET Core  |
 | **Proficient** | TypeScript · Chef · OpenAPI · JWT / OAuth 2.0 · GCP BigQuery · Terraform · Vault · Metabase · LaTeX · Lua |
 | **Familiar** | Rust · C++ · C · WebGPU · Three.js |
 | **Domain** | Fintech · Payment Systems · Microservices · Event-Driven · High Availability · PCI-DSS · GDPR |
